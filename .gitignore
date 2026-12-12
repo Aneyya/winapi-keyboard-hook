@@ -1,0 +1,11 @@
+*.log
+*.txt
+*.exe
+*.obj
+*.pdb
+build/
+x64/
+Debug/
+Release/
+.vs/
+*.pdf
