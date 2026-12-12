@@ -9,3 +9,5 @@ Debug/
 Release/
 .vs/
 *.pdf
+*.sln
+*.vcxproj*
