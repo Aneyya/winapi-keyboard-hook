@@ -38,4 +38,3 @@ A lightweight C++ demonstration of how Windows processes low-level keyboard even
     ./winapi-keyboard-hook.exe
 
 Events are written locally to `input_events.log` in the working directory (excluded from Git via `.gitignore`).
-"""
